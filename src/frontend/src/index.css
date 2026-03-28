@@ -1,0 +1,146 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+    --background: 0.09 0.02 240;
+    --foreground: 0.95 0.01 240;
+    --card: 0.14 0.03 240;
+    --card-foreground: 0.95 0.01 240;
+    --popover: 0.14 0.03 240;
+    --popover-foreground: 0.95 0.01 240;
+    --primary: 0.65 0.18 220;
+    --primary-foreground: 0.98 0.005 240;
+    --secondary: 0.18 0.03 240;
+    --secondary-foreground: 0.85 0.01 240;
+    --muted: 0.18 0.03 240;
+    --muted-foreground: 0.55 0.05 240;
+    --accent: 0.65 0.18 220;
+    --accent-foreground: 0.98 0.005 240;
+    --destructive: 0.6 0.22 25;
+    --destructive-foreground: 0.98 0.005 240;
+    --border: 0.25 0.04 240;
+    --input: 0.25 0.04 240;
+    --ring: 0.65 0.18 220;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    background-color: #0b1119;
+    color: #f2f6fa;
+    font-family: "Inter", system-ui, sans-serif;
+  }
+}
+
+.gaming-card {
+  background-color: #1a2430;
+  border: 1px solid #2a3543;
+  border-radius: 12px;
+}
+
+.gaming-nav {
+  background: linear-gradient(to right, #0c131c, #111a24);
+  border-bottom: 1px solid #1e2d3d;
+}
+
+.hero-gradient {
+  background: linear-gradient(135deg, #0b1119 0%, #0d1b2a 50%, #0b1119 100%);
+}
+
+.btn-primary {
+  background: linear-gradient(to right, #2f7dff, #2aa6ff);
+  color: white;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 10px 24px;
+  transition: opacity 0.2s;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+.nav-link {
+  color: #b7c3cf;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: color 0.2s;
+  position: relative;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #3db7ff;
+}
+
+.nav-link.active::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background-color: #3db7ff;
+  border-radius: 1px;
+}
+
+.presence-online {
+  background-color: #22c55e;
+}
+.presence-away {
+  background-color: #f59e0b;
+}
+.presence-offline {
+  background-color: #4b5563;
+}
+
+.badge-notification {
+  background-color: #ff4d4f;
+  color: white;
+  font-size: 10px;
+  font-weight: 700;
+  border-radius: 999px;
+  min-width: 16px;
+  height: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 4px;
+}
+
+.category-badge {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border-radius: 4px;
+  padding: 2px 8px;
+}
+
+.xp-bar {
+  background-color: #2a3543;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.xp-fill {
+  background: linear-gradient(to right, #2f7dff, #3db7ff);
+  border-radius: 999px;
+  transition: width 0.5s ease;
+}
+
+.section-title {
+  color: #f2f6fa;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
